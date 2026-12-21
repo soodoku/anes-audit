@@ -1,0 +1,7 @@
+"group","connection","n","earlier","profile_dialup_yes","profile_dialup_no","profile_dialup_missing","reached","zero_news_days"
+"FTF","Broadband",1258,0,0,0,1258,644,309
+"Web no","Broadband",208,208,2,19,187,65,51
+"Web yes","Broadband",2793,2766,38,2683,72,1637,391
+"FTF","Dial-Up",22,0,0,0,22,8,10
+"Web no","Dial-Up",243,240,2,0,241,40,108
+"Web yes","Dial-Up",75,75,46,27,2,21,17
