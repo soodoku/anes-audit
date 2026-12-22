@@ -1,8 +1,18 @@
-# 023 · Five incumbent surnames differ from FEC records
+# 023 · Five candidate surnames differ from election records
 
-**Spelling discrepancy** · ANES cumulative release of February 5, 2026
+**Spelling discrepancy** · 2016 · Study V168517 and V168519
 
-In 2016 the candidate fields V168517 and V168519 differ from FEC surnames in five districts covering 36 interviews. For example, Connecticut 5 lists Elizabeth H. Etsy for Elizabeth Esty. Compare names after matching the district and party. Name differences do not determine the incumbency count.
+The [FEC’s House results](https://www.fec.gov/resources/cms-content/documents/federalelections2016.xlsx) and the [2016 ANES candidate fields](https://electionstudies.org/data-center/2016-time-series-study/) spell five surnames differently within districts already flagged for incumbency. An exact surname match would miss these records.
+
+| District | FEC | ANES | Interviews |
+| --- | ---: | ---: | ---: |
+| CT 5 | Esty | Etsy | 10 |
+| FL 16 | Buchanan | Buchanon | 8 |
+| MN 4 | McCollum | McCollom | 8 |
+| NY 9 | Clarke | Clark | 2 |
+| PA 9 | Shuster | Schuster | 8 |
+
+Matching by party and surname corroborates 2,596 of 2,632 records. The 36 remaining interviews account for all five discrepancies. The [incumbency check](../022-house-incumbency/) uses state and district independently of spelling.
 
 [house_names.csv](../../analysis/results/house_names.csv) · [house2016.csv](../../analysis/results/house2016.csv) · [Background](../../analysis/breaks.md)
 

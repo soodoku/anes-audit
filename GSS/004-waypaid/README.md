@@ -10,4 +10,6 @@
 
 Grouping all alternatives to salary or hourly pay gives 12.0%, 10.7% and 9.2%. Tracking code 3 alone suggests that “other” pay disappeared and returned. The counts are consistent with a change in how detailed replies were recorded. Check the year-specific questionnaire and write-in coding instructions before choosing a recode. These are distinct cross-sections.
 
+Compare WAYPAID in the [2014 Stata file](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2014_stata.zip), [2018 Stata file](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2018_stata.zip) and [2022 Stata file](https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2022_stata.zip). The [NORC download page](https://gss.norc.org/get-the-data/stata.html) lists all six studies.
+
 [Code sets](../studies/results/sets.csv) · [Check](check.R). Run `Rscript GSS/004-waypaid/check.R` at the root.

@@ -30,3 +30,5 @@ Compare neighboring administrations, country versions, ballots, modes, releases,
 ## Publish reproducible cases
 
 Distinguish a statistical lead, corroborated anomaly, identified mechanism, independently verified error, documented design change and historical fix. Record null results and explain exclusions. Give each finding a stable folder, README, runnable check, inputs, raw example, counts, substantive consequence and limits. Test a constructed counterexample and reconcile a key count independently. For this repository use the survey folders, run make catalog, and follow the relevant raw rebuild instructions. Elsewhere adapt the structure to the project.
+
+For each survey, put every case in the main README table with the file and year, a plain-English title, status and direct link. In each case README cite the source question, page or field alongside the precise discrepancy. Tabulate one or two consequences with denominators and weighting stated. Distinguish a sensitivity calculation from an established correction.

@@ -34,4 +34,4 @@ Run `make catalog` from the repository root with base R. Each check reads the co
 
 ## Adding a case
 
-Keep the existing IDs stable. Create the next numbered folder with a README and check.R. Give the release, field, expected rule, result, limits, evidence links and rebuild command. Include a check that fails if the discrepancy disappears. Record later fixes alongside the original evidence. Add a row here and link it from the [main catalog](../README.md). See [planned checks](../analysis/ROADMAP.md).
+Keep the existing IDs stable. Create the next numbered folder with a README and check.R. Name the file and year. Explain the discrepancy in plain English, cite the exact source field or codebook page, and tabulate one or two consequences. Explain the limits and include the rebuild command. Include a check that fails if the discrepancy disappears. Record later fixes alongside the original evidence. Add a row here and link it from the [main catalog](../README.md). See [planned checks](../analysis/ROADMAP.md).

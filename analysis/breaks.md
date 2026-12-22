@@ -15,7 +15,7 @@ Kansas illustrates why this matters. The FEC records 166,998 general-election vo
 
 Within the 2,632 conflicts, 2,596 have a matching surname in the corresponding party's candidate field. [The remaining 36](results/house_names.csv) have five spelling differences, including Esty/Etsy and Shuster/Schuster. The names corroborate the district match. They do not determine which cases get counted.
 
-**Implication.** Avoid using the released 2016 indicator to separate open seats from incumbent races without reconstructing it. Removing just the identified conflicts leaves 450 records coded open (10.54% of all respondents). This is a sensitivity calculation. We have not validated the remaining 450 as open seats. The [cumulative codebook](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=397) notes candidate preload problems. The comparison does not establish what caused the miscoding.
+**Implication.** Avoid using the released 2016 indicator to separate open seats from incumbent races without reconstructing it. Removing just the identified conflicts leaves 450 records coded open (10.54% of all respondents). This is a sensitivity calculation. We have not validated the remaining 450 as open seats. The [cumulative codebook](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=401) notes candidate preload problems. The comparison does not establish what caused the miscoding.
 
 ## How to check it
 

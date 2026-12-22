@@ -1,10 +1,18 @@
-# 017 · Political discussion codes 6 and 7 are absent
+# 017 · Undocumented discussion codes 6 and 7 no longer appear
 
-**Historical report cleared** · ANES cumulative release of February 5, 2026
+**Historical report cleared** · 1984–2020 · Cumulative VCF0731, 2004 study V045153
 
-Rob Lytle reported undocumented values in VCF0731. The current file contains only 1, 5, 8 and 9 among stored responses. In 2004 the cumulative field combines 146 absent responses with one refusal at 9.
+[Rob Lytle’s finding](https://www.gojiberries.io/another-anes-goof-em-up-vcf0731/) concerned whether people discuss politics with family or friends. The current file uses only the four listed codes. There is still an important limit to interpreting code 9.
 
-[VCF0731.csv](../../analysis/results/VCF0731.csv) · [source2004.csv](../../analysis/results/source2004.csv) · [Background](../../analysis/findings.md)
+| Interpretation of 2004 code 9 | People |
+| --- | ---: |
+| All records assigned 9 | 147 |
+| Absent study response | 146 |
+| Recorded refusal | 1 |
+
+Counting all 147 as refusals overstates recorded refusals by 146. See the [2004 source comparison](../../analysis/results/source2004.csv). The historical release remains untested.
+
+[ANES cumulative codebook, February 2026, PDF page 331](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=331) · [VCF0731.csv](../../analysis/results/VCF0731.csv) · [source2004.csv](../../analysis/results/source2004.csv) · [Background](../../analysis/findings.md)
 
 ## Reproduce
 

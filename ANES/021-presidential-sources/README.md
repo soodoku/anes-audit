@@ -1,10 +1,17 @@
-# 021 · The Democratic thermometer cites the Republican field
+# 021 · The Democratic rating cites the Republican candidate in 12 elections
 
-**Documentation error** · ANES cumulative release of February 5, 2026
+**Documentation error** · 1968–2012 · Cumulative VCF0424
 
-From 1968 through 2012 VCF0424 cites the opposing candidate’s field. In 2004 V043038 reproduces 88 Kerry ratings while V043039 reproduces all 1,191. Keep the released scores and correct the citation.
+The listed source for the Democratic candidate’s rating points to the Republican candidate. In 2004 the book points to V043038 (Bush) instead of V043039 (Kerry). We capped later study ratings at 97 as the cumulative definition requires.
 
-[source_therm.csv](../../analysis/results/source_therm.csv) · [Background](../../analysis/reconstruction.md)
+| Which source reproduces the Democratic rating? | 2004 matches | Matches across 12 elections |
+| --- | ---: | ---: |
+| Republican field in Sources | 88 of 1,191 | 2,825 of 26,800 |
+| Democratic field | 1,191 of 1,191 | 26,800 of 26,800 |
+
+Following the printed source list gives 23,975 wrong reconstructions across complete pairs. The released Democratic scores agree with the [candidate-specific study fields](../../analysis/candidates.csv).
+
+[ANES cumulative codebook, February 2026, PDF page 206](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=206) · [source_therm.csv](../../analysis/results/source_therm.csv) · [Background](../../analysis/reconstruction.md)
 
 ## Reproduce
 

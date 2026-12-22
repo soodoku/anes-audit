@@ -1,10 +1,17 @@
-# 008 · The code for no changes from 5 to 2
+# 008 · The dictionary sends all 1,130 no answers to the wrong code
 
-**Documentation error** · ANES cumulative release of February 5, 2026
+**Documentation error** · 2024 · Cumulative VCF0878 and study V241379
 
-The 2024 study uses V241379 = 2 for no. VCF0878 retains 2 while the cumulative dictionary gives 5. Using only 1 and 5 gives 100% support for adoption by gay or lesbian couples. Including the 1,130 no answers gives 78.1% among substantive responses.
+The question asks whether gay or lesbian couples should be allowed to adopt children. The cumulative dictionary says 1 means yes and 5 means no. The [2024 study, V241379](https://electionstudies.org/wp-content/uploads/2025/05/anes_timeseries_2024_userguidecodebook_20250430.pdf#page=157) uses 2 for no. The cumulative file retains every one of those twos.
 
-[adoption_source.csv](../../analysis/results/adoption_source.csv) · [adoption.csv](../../analysis/results/adoption.csv) · [Background](../../analysis/reconstruction.md)
+| Codes counted in 2024 | Yes | No | Unweighted yes share |
+| --- | ---: | ---: | ---: |
+| 1 and 5 | 4,041 | 0 | 100.0% |
+| 1 and 2 | 4,041 | 1,130 | 78.1% |
+
+Using the cumulative dictionary alone overstates support by 21.9 percentage points among substantive responses.
+
+[ANES cumulative codebook, February 2026, PDF page 388](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=388) · [adoption_source.csv](../../analysis/results/adoption_source.csv) · [adoption.csv](../../analysis/results/adoption.csv) · [Background](../../analysis/reconstruction.md)
 
 ## Reproduce
 

@@ -1,10 +1,18 @@
-# 015 · Nine 2024 indexes are empty
+# 015 · The release contains answers but leaves nine indexes empty
 
-**Coverage gap** · ANES cumulative release of February 5, 2026
+**Coverage gap** · 2024 · Cumulative, nine indexes
 
-All nine audited indexes have usable components in 2024 but no valid scores. For VCF0648 the mechanical formula yields 4,936 scores. ANES describes a partial release. Verify question comparability before filling gaps.
+Selecting a published index can silently remove the entire 2024 wave. The component answers often suffice to calculate a score using earlier rules. ANES describes a [partial update](https://electionstudies.org/time-series-cumulative-data-file-updates-errata/).
 
-[indexes.csv](../../analysis/results/indexes.csv) · [Background](../../analysis/README.md)
+| Measure | Published usable scores | Computable from available inputs |
+| --- | ---: | ---: |
+| External efficacy VCF0648 | 0 | 4,936 |
+| Government responsiveness VCF0649 | 0 | 5,261 |
+| Trust VCF0656 | 0 | 5,263 |
+
+These counts show potential coverage. Verify wording before extending an older formula. See also [the trust index](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=305).
+
+[ANES cumulative codebook, February 2026, PDF page 302](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=302) · [indexes.csv](../../analysis/results/indexes.csv) · [Background](../../analysis/README.md)
 
 ## Reproduce
 

@@ -1,0 +1,5 @@
+if (file.exists("check.R")) setwd("../..")
+x <- read.csv("Pew/003-households/counts.csv")
+a <- aggregate(cbind(pairs,more,equal)~year,x,sum)
+stopifnot(sum(a$pairs)==145875,all(a$more==c(30,1,0,0,16)),sum(a$equal)==129)
+print(a)

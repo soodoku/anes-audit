@@ -1,6 +1,6 @@
 source("analysis/cdf.R")
 library(haven)
-dir.create("results", showWarnings = FALSE)
+dir.create("analysis/results", showWarnings = FALSE)
 save_table <- function(d, name) write.csv(d, paste0("analysis/results/", name, ".csv"), row.names = FALSE)
 x <- read_dta(cdf_bytes())
 stopifnot(unique(x$Version) == "ANES_CDF_VERSION:2026-Feb-5")

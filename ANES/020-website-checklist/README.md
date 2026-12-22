@@ -1,8 +1,15 @@
-# 020 · Web respondents lacked a none option
+# 020 · The web checklist has 453 refusals and no recorded option for none
 
-**Routing lead** · 2012 ANES media replication
+**Routing lead** · 2012 · Time Series, pre-election website checklist
 
-In the 2012 website checklist, 453 of 1,947 eligible web respondents were coded as refusals. None of the web respondents had the explicit none option. The face-to-face group had it. The comparison cannot tell us how many refusals meant none.
+The [questionnaire, pages 133–134](https://electionstudies.org/wp-content/uploads/2012/02/anes_timeseries_2012_qnaire_pre.pdf#page=133) specifies a none option for web users. The [codebook, PDF pages 885–886](https://electionstudies.org/wp-content/uploads/2012/02/anes_timeseries_2012_userguidecodebook.pdf#page=885) marks that field inapplicable for every web interview. The refusal field is labeled face-to-face only.
+
+| Mode | Eligible | Recorded none | Recorded refusal |
+| --- | ---: | ---: | ---: |
+| Face-to-face | 827 | 96 | 9 (1.1%) |
+| Web | 1,947 | 0 | 453 (23.3%) |
+
+Deleting coded refusals removes almost a quarter of the eligible web group. These fields cannot tell us how many people meant none. We need the programmed instrument to determine what respondents saw.
 
 [media2012/results/batteries.csv](../../analysis/media2012/results/batteries.csv) · [Background](../../analysis/media2012/README.md)
 

@@ -2,7 +2,7 @@
 
 ## 021. Two candidates, one citation
 
-The [February 2026 codebook](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=202) gives the Republican candidate's field as the source for Democratic feeling thermometer VCF0424 for every presidential election from 1968 through 2012. In 2004 it points to V043038 (Bush). That reproduces only 88 of 1,191 complete Kerry ratings. V043039 (Kerry) reproduces all 1,191.
+The [February 2026 codebook](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=206) gives the Republican candidate's field as the source for Democratic feeling thermometer VCF0424 for every presidential election from 1968 through 2012. In 2004 it points to V043038 (Bush). That reproduces only 88 of 1,191 complete Kerry ratings. V043039 (Kerry) reproduces all 1,191.
 
 [Across the 12 elections](results/source_therm.csv), the published references reproduce 2,825 of 26,800 Democratic ratings. [Candidate-specific fields](candidates.csv) reproduce all 26,800 on both sides. This implicates the documentation. There is no reason here to swap the released scores. The citations agree from 2016 through 2024. We require valid ratings for both candidates in both files. Through 1976 only 0–97 count as valid. Later study ratings of 98–100 become 97 in the cumulative file.
 

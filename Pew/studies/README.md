@@ -1,0 +1,7 @@
+# Pew Global Attitudes, spring 2009–2017
+
+The [Pakistan project](https://github.com/in-rolls/pew-pakistan-nonresponse) supplied the local study files and the initial question crosswalk. Download the corresponding Spring surveys from [Pew](https://www.pewresearch.org/global/datasets/). Put one SPSS file under each year directory in PEW_DIR or use the default paths in [SHA256SUMS](SHA256SUMS). Run `make pew` from the repository root with R, haven, tidyselect and data.table. For the separate 2010 interviewer comparison see [the shared analysis](../../analysis/reconstruction.md#inputs).
+
+[Coverage](roster.csv) includes 303,643 interviews across nine files. The [field inventory](fields.csv) compares observed values with SPSS labels for numeric fields with at most 50 labels and 50 observed values. Numeric scales may intentionally label only their endpoints. The [reader](files.R) preserves user-defined missing values and uses Latin-1 for 2009. No respondent records are distributed.
+
+[Country tables](items.csv) report weighted shares for US and China ratings by recorded sex (1 male, 2 female), with unweighted interview counts. Codes 1–2 are favorable, 3–4 unfavorable, 8 don't know and 9 refusal. Unasked blanks are excluded. The same field name can refer to different subjects in different years. [The scan](scan.R) checks country names in each question label. [The test](test.R) reconstructs the published 2014 Pakistan Q15a topline from the SPSS file.

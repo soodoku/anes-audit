@@ -1,10 +1,19 @@
-# 012 · Mixed-mode codes lack Stata labels
+# 012 · Stata leaves four interview-mode codes unlabeled
 
-**Metadata gap** · ANES cumulative release of February 5, 2026
+**Metadata gap** · 2024 · Cumulative VCF0017
 
-The 2024 PDF lists VCF0017 codes 6–9 for mixed interview modes. Stata leaves all four unlabeled, affecting 534 records. Preserve the codes when attaching labels.
+The PDF describes four ways respondents switched interview mode between waves. Stata stores the codes without the corresponding value labels. An analysis limited to labeled modes would drop 534 interviews.
 
-[code_flags.csv](../../analysis/results/code_flags.csv) · [Background](../../analysis/README.md)
+| Code | Before → after election | Records |
+| --- | ---: | ---: |
+| 6 | In person → video | 341 |
+| 7 | In person → telephone | 174 |
+| 8 | Telephone → in person | 16 |
+| 9 | Telephone → video | 3 |
+
+Those interviews account for 9.7% of the 5,521 records in 2024. Attach the PDF labels before comparing modes.
+
+[ANES cumulative codebook, February 2026, PDF page 27](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=27) · [code_flags.csv](../../analysis/results/code_flags.csv) · [Background](../../analysis/README.md)
 
 ## Reproduce
 

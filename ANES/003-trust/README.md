@@ -1,10 +1,17 @@
-# 003 · Trust scores for people without usable answers
+# 003 · People who answered none of the trust questions receive zero
 
-**Coding discrepancy** · ANES cumulative release of February 5, 2026
+**Coding error** · 2008 · Cumulative VCF0656
 
-The 2008 trust index VCF0656 should average usable items. Case 59 scores 29 instead of 39. Forty-nine comparable scores differ, and six respondents with no usable answers receive zero. Treating code 9 as zero reproduces the pattern.
+The trust score should average only valid answers. A zero means the least trust possible. Case 1756 has four missing codes of 9 but receives zero instead of 999. Counting 9 as zero reproduces the released scores, although we cannot see the production code.
 
-[0656.csv](../../analysis/results/0656.csv) · [Background](../../analysis/findings.md)
+| Example | Published score | Using valid answers |
+| --- | ---: | ---: |
+| Case 59, one missing answer | 29 | 39 |
+| Case 1756, four missing answers | 0 | Missing |
+
+Six people with no usable answers receive zero. Among the other 49 discrepancies the published score averages 20.31 points below the reconstruction.
+
+[ANES cumulative codebook, February 2026, PDF page 305](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=305) · [0656.csv](../../analysis/results/0656.csv) · [Background](../../analysis/findings.md)
 
 ## Reproduce
 

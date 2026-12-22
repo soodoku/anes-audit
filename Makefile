@@ -52,8 +52,8 @@ changes:
 
 .PHONY: catalog
 catalog:
-	@set -e; for dir in ANES/[0-9]*/ GSS/[0-9]*/; do \
-		test -s "$$dir/README.md"; \
+	@set -e; for dir in ANES/[0-9]*/ GSS/[0-9]*/ Pew/[0-9]*/; do \
+		test -s "$$dir/README.md"; grep -Fq "($$dir)" README.md; \
 		grep -Fq "($${dir#*/})" "$${dir%%/*}/README.md"; \
 		echo "$$dir"; Rscript --vanilla "$$dir/check.R"; \
 	done
@@ -86,3 +86,10 @@ anes-studies:
 	Rscript --vanilla ANES/studies/report.R
 	Rscript --vanilla ANES/024-trust-codes/check.R
 	Rscript --vanilla ANES/025-interview-reactions/check.R
+
+.PHONY: pew
+pew:
+	Rscript --vanilla Pew/studies/scan.R
+	Rscript --vanilla Pew/003-households/rebuild.R
+	Rscript --vanilla Pew/004-india/rebuild.R
+	Rscript --vanilla Pew/studies/test.R

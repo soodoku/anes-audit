@@ -4,7 +4,7 @@ In the [ANES cumulative file](https://electionstudies.org/data-center/anes-time-
 
 ## How to reproduce it
 
-The [codebook, pp. 200–201](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=200) says to subtract the Republican rating from the Democratic rating, add 100, divide by two and round fractions up. The inputs run from 0 through 97. Codes 98 and 99 mean no usable rating. On the index, 98 and 99 are valid, and missing codes are 998 and 999.
+The [codebook, pp. 200–201](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf#page=204) says to subtract the Republican rating from the Democratic rating, add 100, divide by two and round fractions up. The inputs run from 0 through 97. Codes 98 and 99 mean no usable rating. On the index, 98 and 99 are valid, and missing codes are 998 and 999.
 
 | 2008 case | Biden VCF0425 | Palin VCF0427 | Published VCF0415 | Following the codebook |
 |---:|---:|---:|---:|---:|
