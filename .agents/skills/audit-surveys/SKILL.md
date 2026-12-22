@@ -32,3 +32,9 @@ Compare neighboring administrations, country versions, ballots, modes, releases,
 Distinguish a statistical lead, corroborated anomaly, identified mechanism, independently verified error, documented design change and historical fix. Record null results and explain exclusions. Give each finding a stable folder, README, runnable check, inputs, raw example, counts, substantive consequence and limits. Test a constructed counterexample and reconcile a key count independently. For this repository use the survey folders, run make catalog, and follow the relevant raw rebuild instructions. Elsewhere adapt the structure to the project.
 
 For each survey, put every case in the main README table with the file and year, a plain-English title, status and direct link. In each case README cite the source question, page or field alongside the precise discrepancy. Tabulate one or two consequences with denominators and weighting stated. Distinguish a sensitivity calculation from an established correction.
+
+## Trace a published claim
+
+Link the article and original survey documentation. Record the exact years, population, question, numerator, denominator, weight and release. Distinguish the author's stated choices from choices inferred by reproducing rounded estimates. Check all intervening waves for changes in eligibility. Show raw counts and weighted estimates side by side.
+
+Change one decision at a time. For two measures of the same idea, compare both among respondents answering both and tabulate disagreements. For a ranking, compare all respondents, each item's raters and the same people rating every item. For a record, compute the previous maximum and its distance from the reported record. Report results that survive the checks too. Keep these comparisons separate from confirmed errors. See [worked examples](../../../analysis/press/).

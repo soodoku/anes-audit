@@ -93,3 +93,13 @@ pew:
 	Rscript --vanilla Pew/003-households/rebuild.R
 	Rscript --vanilla Pew/004-india/rebuild.R
 	Rscript --vanilla Pew/studies/test.R
+
+.PHONY: press coverage
+press:
+	Rscript --vanilla GSS/005-sexfreq/rebuild.R
+	Rscript --vanilla analysis/press/rebuild.R
+	Rscript --vanilla GSS/005-sexfreq/check.R
+	Rscript --vanilla analysis/press/check.R
+
+coverage:
+	Rscript --vanilla analysis/coverage.R

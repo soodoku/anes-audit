@@ -1,0 +1,28 @@
+test,survey,unit,total,flagged
+At least 10 percentage points,ANES,code pairs,24743,2617
+At least 10 percentage points,GSS,code pairs,143850,6024
+At least 10 percentage points,Pew,weighted share pairs,2568,402
+Dictionary codes changed,ANES,field pairs,2455,978
+Dictionary codes changed,GSS,field pairs,19069,0
+Interviewer diversity,ANES,IDs across 14 waves,895,4
+Interviewer diversity,GSS,IDs across 3 waves,106,0
+Interviewer diversity,Pew,IDs across 2 waves,125,18
+Interviewer duration,ANES,IDs across 12 waves,748,42
+Interviewer duration,GSS,IDs across 3 waves,106,10
+Interviewer missing,ANES,IDs across 14 waves,895,14
+Interviewer missing,GSS,IDs across 3 waves,106,1
+Interviewer missing,Pew,IDs across 2 waves,125,25
+Interviewer selective,Pew,IDs across 2 waves,125,4
+Observed codes changed,ANES,field pairs,2455,1292
+Observed codes changed,GSS,field pairs,19069,3685
+Observed codes changed,Pew,country-sex-item pairs,856,246
+Outside numeric profile,ANES,field-years,31094,3193
+Outside numeric profile,GSS,field-years,28455,2729
+Outside numeric profile,Pew,field-years,6445,294
+Raw values differ,ANES,jointly observed cells,16409729,5749493
+Raw values differ,GSS,matched cells including missing,68146975,0
+"Same count, different codes",ANES,field pairs,2455,181
+"Same count, different codes",GSS,field pairs,19069,516
+"Same count, different codes",Pew,country-sex-item pairs,856,0
+consistency,ANES,respondent comparisons,411023,765
+indexes,ANES,respondent comparisons,390533,14643

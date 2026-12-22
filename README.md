@@ -2,6 +2,8 @@
 
 Browse the [ANES](#anes), [GSS](#gss) and [Pew](#pew) findings. Each case links the source material to a numerical comparison and a runnable check. Open questions and changes in coding are listed alongside confirmed errors.
 
+[Which tests ran on which files?](analysis/coverage.md) · [Rechecking The Atlantic, The Washington Post and The Diplomat](analysis/press/)
+
 ## ANES
 
 | File and year | What we found | Status | Case |
@@ -40,6 +42,7 @@ Browse the [ANES](#anes), [GSS](#gss) and [Pew](#pew) findings. Each case links 
 | 2008–12 · Cross-sections and panels INTYRS | 123 interviewer IDs share the same 191-day tenure in 2010 | Construction lead | [002](GSS/002-interviewer-tenure/) |
 | 2002 · Cross-section ADHDKNOW | Two codes mean “no answer,” but one survives missing-value exclusion | Coding ambiguity | [003](GSS/003-two-no-answer-codes/) |
 | 2002–22 · Cross-sections WAYPAID | A stable dictionary hides changing payment categories | Comparability warning | [004](GSS/004-waypaid/) |
+| 2012 · Cross-section SEXFREQ | Skipping 405 people with zero partners cuts the measured share reporting no sex to 3.1% | Documented routing change | [005](GSS/005-sexfreq/) |
 
 ## Pew
 
@@ -52,7 +55,7 @@ Browse the [ANES](#anes), [GSS](#gss) and [Pew](#pew) findings. Each case links 
 
 ## Reproduce the findings
 
-Run `make catalog` from the repository root with base R to check the published evidence for all 33 cases. A passing check means the documented result is reproducible. It does not establish that an open question is an error.
+Run `make catalog` from the repository root with base R to check the published evidence for all 34 cases. A passing check means the documented result is reproducible. It does not establish that an open question is an error.
 
 - [ANES individual studies](ANES/studies/) and [cumulative reconstruction](analysis/)
 - [GSS annual files and panel follow-up](GSS/)
