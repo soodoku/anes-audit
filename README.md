@@ -4,6 +4,8 @@ Reproducible checks of the American National Election Studies. The cumulative fi
 
 [Reconstruction and cross-survey methods](reconstruction.md) · [Interviewer reports](results/reports.md) · [Study coverage](results/source_roster.csv)
 
+[Abrupt changes across surveys](results/changes.csv) · [2016 House races checked against FEC results](breaks.md)
+
 ## Discrepancies
 
 | ID | Year and variable | What goes wrong | Evidence |
@@ -21,6 +23,7 @@ Reproducible checks of the American National Election Studies. The cumulative fi
 | 011 | 2004, 2020, 2024 VCF0704, VCF0706 | The codebooks limit major third-party votes to four elections. VCF0706 includes four 2004 Nader voters, verified against V045026. VCF0704 includes 98 other votes in 2020 and 17 code 3s in 2024. The intended treatment needs clarification. | [Rows](results/third_party.csv) |
 | 012 | 2024 VCF0017 | Stata omits labels for 534 mixed-mode cases. PDF codes 6–9 describe the combinations. | [Flags](results/code_flags.csv) |
 | 021 | 1968–2012 VCF0424 | The codebook cites the Republican field for the Democratic rating in 12 elections. The correct field reproduces all 26,800 complete pairs. | [Annual results](results/source_therm.csv) |
+| 022 | 2016 V168516 and VCF0902–04 | ANES codes 2,632 respondents in 259 districts as having no incumbent running where the FEC identifies one. | [Districts](results/house2016.csv) |
 
 ### Another discrepancy in one district
 
@@ -49,7 +52,7 @@ These are unweighted percentages among substantive responses. The source codeboo
 
 ## Running and extending the audit
 
-Run `make extended` for both the original audit and the new source and survey tests. See [additional inputs](reconstruction.md#inputs).
+Install readxl and run `make fetch-fec` once for [the House audit](breaks.md). Run `make extended` for both the original audit and the new source and survey tests. See [additional inputs](reconstruction.md#inputs).
 
 Put the four files identified in [SHA256SUMS](SHA256SUMS) in data/. Run `make check` with R, haven, Poppler's pdftotext, unzip and shasum. See [input provenance](findings.md#scope-and-rerun). The data stay local. All CSV outputs are regenerable.
 
