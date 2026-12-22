@@ -1,3 +1,4 @@
+source("cdf.R")
 library(data.table)
 library(haven)
 library(readxl)
@@ -11,7 +12,7 @@ inc <- fec[col6=="(I)" & col11!="R/W" & (grepl("^[1-9][0-9]*$",col16) | col16=="
            .(state=col2,district=pmax(1L,as.integer(col4)),candidate=col9,fec_id=col5,surname=col8,party=substr(col11,1,1))]
 stopifnot(inc[,all(uniqueN(fec_id)==1),by=.(state,district)][,all(V1)])
 inc <- unique(inc,by=c("state","district"))
-x <- as.data.table(read_dta(Sys.glob("data/*cdf*dta"),
+x <- as.data.table(read_dta(cdf_bytes(),
        col_select=c(VCF0004,VCF0006,VCF0900,VCF0902,VCF0903,VCF0904)))
 e <- new.env()
 a <- e[[load("data/studies/timeseries_2016.rda",e)[1]]]

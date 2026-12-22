@@ -1,7 +1,7 @@
 .PHONY: check
 check:
 	shasum -a 256 -c SHA256SUMS
-	unzip -oq data/anes_timeseries_cdf_stata_20260205.zip -d data
+	unzip -oq data/anes_timeseries_cdf_stata_20260205.zip "*.pdf" -d data
 	Rscript audit.R
 	Rscript field.R
 	Rscript verify.R
@@ -12,7 +12,7 @@ check:
 .PHONY: sources surveys extended
 sources:
 	shasum -a 256 -c STUDY_SHA256SUMS
-	unzip -oq data/anes_timeseries_cdf_stata_20260205.zip -d data
+	unzip -oq data/anes_timeseries_cdf_stata_20260205.zip "*.pdf" -d data
 	pdftotext -layout data/anes_timeseries_cdf_codebook_var_20260205.pdf data/book
 	mkdir -p data/studies
 	tar -xzf data/anesr.tar.gz --strip-components 2 -C data/studies --include '*/data/timeseries_????.rda'
@@ -43,9 +43,17 @@ fetch-fec:
 changes:
 	shasum -a 256 -c FEC_SHA256SUMS
 	shasum -a 256 -c STUDY_SHA256SUMS
-	unzip -oq data/anes_timeseries_cdf_stata_20260205.zip -d data
+	unzip -oq data/anes_timeseries_cdf_stata_20260205.zip "*.pdf" -d data
 	mkdir -p data/studies
 	tar -xzf data/anesr.tar.gz --strip-components 2 -C data/studies --include '*/data/timeseries_2016.rda'
 	Rscript --vanilla scan_changes.R
 	Rscript --vanilla test_changes.R
 	Rscript --vanilla house.R
+
+.PHONY: catalog
+catalog:
+	@set -e; for dir in cases/[0-9]*/; do \
+		test -s "$$dir/README.md"; \
+		grep -Fq "($${dir#cases/})" cases/README.md; \
+		echo "$$dir"; Rscript --vanilla "$$dir/check.R"; \
+	done

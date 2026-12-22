@@ -1,5 +1,6 @@
+source("cdf.R")
 library(haven)
-x <- read_dta(Sys.glob("data/*cdf*dta"),col_select=c(VCF0004,VCF0006,VCF0009x,VCF0415,VCF0425,VCF0427,VCF0414))
+x <- read_dta(cdf_bytes(),col_select=c(VCF0004,VCF0006,VCF0009x,VCF0415,VCF0425,VCF0427,VCF0414))
 x[] <- lapply(x, zap_labels)
 z <- subset(x,VCF0004==2008)
 with(z,{
@@ -19,7 +20,7 @@ for (v in c("0290","0291","0412","0413","0414","0415")) {
 }
 
 # In 2020 the Sources lines cite presidential ratings, while Notes cite VP ratings.
-ratings <- read_dta(Sys.glob("data/*cdf*dta"), col_select = c(
+ratings <- read_dta(cdf_bytes(), col_select = c(
   VCF0004, VCF0414, VCF0415, VCF0424, VCF0425, VCF0426, VCF0427
 ))
 ratings[] <- lapply(ratings, zap_labels)

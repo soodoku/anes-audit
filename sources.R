@@ -1,3 +1,4 @@
+source("cdf.R")
 library(haven)
 library(data.table)
 book <- readLines("data/book",warn=FALSE)
@@ -12,7 +13,7 @@ refs <- rbindlist(lapply(seq_along(keys),function(i) {
   if (!length(lines)) return(NULL)
   data.table(variable=keys[i],year=as.integer(substr(lines,1,4)),source=trimws(sub("^.*?: +","",lines)))
 }))
-cdf <- as.data.table(read_dta(Sys.glob("data/*cdf*dta")))
+cdf <- as.data.table(read_dta(cdf_bytes()))
 cdf <- cdf[,lapply(.SD,zap_labels)]
 stopifnot(!anyNA(cdf$VCF0006), !anyDuplicated(cdf,by=c("VCF0004","VCF0006")))
 early <- read_dta(Sys.glob("../stddev/data/anes/anes5660/*dta"))

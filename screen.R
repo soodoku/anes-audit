@@ -1,5 +1,6 @@
+source("cdf.R")
 library(haven)
-if (!exists("x")) x <- read_dta(Sys.glob("data/*cdf*dta"))
+if (!exists("x")) x <- read_dta(cdf_bytes())
 y <- x$VCF0004
 years <- sort(unique(y))
 save_csv <- function(d, name) write.csv(d, paste0("results/",name,".csv"),row.names=FALSE)

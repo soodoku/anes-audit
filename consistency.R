@@ -1,5 +1,6 @@
+source("cdf.R")
 library(haven)
-if (!exists("x")) x <- read_dta(Sys.glob("data/*cdf*dta"))
+if (!exists("x")) x <- read_dta(cdf_bytes())
 x[] <- lapply(x,zap_labels)
 y <- x$VCF0004
 compare <- function(target, inputs, expected, eligible=rep(TRUE,length(y))) {
