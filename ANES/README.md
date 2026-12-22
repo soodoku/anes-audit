@@ -1,5 +1,7 @@
 # ANES case files
 
+[Standalone study comparisons](studies/) · [Cumulative file audit](../analysis/)
+
 Run `make catalog` from the repository root with base R. Each check reads the committed evidence and stops if the documented finding changes. A passing check means the evidence still reproduces this finding. The raw-data rebuild commands in each folder require the [source inputs](../analysis/README.md#running-and-extending-the-audit).
 
 | ID | Finding | Status |
@@ -27,6 +29,8 @@ Run `make catalog` from the repository root with base R. Each check reads the co
 | [021](021-presidential-sources/) | The Democratic thermometer cites the Republican field | Documentation error |
 | [022](022-house-incumbency/) | House incumbents classified as absent | External conflict |
 | [023](023-house-names/) | Five incumbent surnames differ from FEC records | Spelling discrepancy |
+| [024](024-trust-codes/) | A trust code changes from some to most of the time | Harmonization warning |
+| [025](025-interview-reactions/) | Code 13 changes from enjoyment to neutral feedback | Harmonization warning |
 
 ## Adding a case
 

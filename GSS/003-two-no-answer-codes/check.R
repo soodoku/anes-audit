@@ -1,0 +1,5 @@
+if (file.exists("check.R")) setwd("../..")
+x <- read.csv("GSS/003-two-no-answer-codes/counts.csv")
+both <- subset(x,label=="no answer")
+stopifnot(sum(x$N)==2765,nrow(both)==2,both$N[both$code=="3"]==47,both$N[both$code==".n"]==12)
+print(both)

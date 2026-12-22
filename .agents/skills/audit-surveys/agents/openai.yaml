@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit Surveys"
+  short_description: "Check survey waves, response codes and interviewer patterns"
+  default_prompt: "Use $audit-surveys to compare individual survey files and investigate changes in codes, missingness and routing."

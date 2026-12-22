@@ -1,0 +1,30 @@
+item,question,code,label,before,left,year,n,answered,after,right,min_share
+whoelse6,Presence of others: no one,1,yes,2018,1441,2022,0,1808,2024,985,0.616075245831552
+mode,Interview done in-person or over the phone,1,in-person,2018,2094,2021,0,4032,2022,1562,0.3764762593396
+intyrs,Years of service as an interviewer at norc,5,10+ years,2008,234,2010,0,2017,2012,225,0.113981762917933
+waypaid,How paid in main job,3,other,2014,148,2018,0,1427,2022,219,0.0922105263157895
+relhh2,Relationship of person 2 to head of household,41,natural/biological child,2018,99,2021,0,2146,2022,176,0.0594594594594595
+spindstatus,SPIND10 coding status,6,"not found, coded",1977,337,1978,0,1532,1980,85,0.0579019073569482
+spoccstatus,SPOCC10 coding status,6,"not found, coded",1977,311,1978,0,1532,1980,58,0.0395095367847411
+paindstatus,PAIND10 coding status,7,"not found, no code assigned",1977,186,1978,0,1532,1980,46,0.0313351498637602
+paindtag,PAIND10 coding tag,3,"not found, not assigned",1977,186,1978,0,1532,1980,46,0.0313351498637602
+occstatus,OCC10 coding status,7,"not found, no code assigned",1977,154,1978,0,1532,1980,45,0.0306539509536785
+occtag,OCC10 coding tag,3,"not found, not assigned",1977,154,1978,0,1532,1980,45,0.0306539509536785
+paoccstatus,PAOCC10 coding status,7,"not found, no code assigned",1977,142,1978,0,1532,1980,45,0.0306539509536785
+paocctag,PAOCC10 coding tag,3,"not found, not assigned",1977,142,1978,0,1532,1980,45,0.0306539509536785
+spoccstatus,SPOCC10 coding status,7,"not found, no code assigned",1977,87,1978,0,1532,1980,43,0.029291553133515
+spocctag,SPOCC10 coding tag,3,"not found, not assigned",1977,87,1978,0,1532,1980,43,0.029291553133515
+waypaid,How paid in main job,4,commission,2010,30,2014,0,1243,2018,33,0.02312543798178
+waypaid,How paid in main job,6,paid by the job,2010,27,2014,0,1243,2018,30,0.0210231254379818
+indstatus,INDUS10 coding status,7,"not found, no code assigned",1977,120,1978,0,1532,1980,29,0.0197547683923706
+indtag,INDUS10 coding tag,3,"not found, not assigned",1977,120,1978,0,1532,1980,29,0.0197547683923706
+hhtype,Household type,12,"2adlts,ntmar,rel,1+kids",2018,44,2021,0,3304,2022,38,0.0184108527131783
+relhh2,Relationship of person 2 to head of household,16,"roommate, housemate",2018,64,2021,0,2146,2022,22,0.0159304851556843
+relhhd2,Relation of 2nd person to household head,16,"roommate, housemate",2018,64,2021,0,2146,2022,22,0.0159304851556843
+sprel,Spouse's religious preference,9,muslim/islam,2018,22,2021,0,1922,2022,26,0.0153482880755608
+relate2,Relationship of 2nd person to household head,6,parent/parent-in-law,2018,24,2021,0,2146,2022,28,0.0144144144144144
+relhh2,Relationship of person 2 to head of household,7,parent,2018,22,2021,0,2146,2022,26,0.0132132132132132
+relhhd2,Relation of 2nd person to household head,7,parent,2018,22,2021,0,2146,2022,26,0.0132132132132132
+tax,R's federal income tax,4,r pays no income tax (vol.),1977,33,1980,0,1383,1982,22,0.0124223602484472
+inthisp,"Is interviewer Spanish, Hispanic or latino",4,cuban,2014,31,2016,0,2852,2018,32,0.0122772277227723
+intethn,Race of interviewer,4,asian,2010,23,2012,0,1972,2014,35,0.0117287098419174

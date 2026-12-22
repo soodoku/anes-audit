@@ -2,7 +2,7 @@
 
 Reproducible checks of the American National Election Studies. The cumulative file tested here is the [February 5, 2026 release](https://electionstudies.org/data-center/anes-time-series-cumulative-data-file/). See the [variable codebook](https://electionstudies.org/wp-content/uploads/2026/02/anes_timeseries_cdf_codebook_var_20260205.pdf) and [official errata](https://electionstudies.org/time-series-cumulative-data-file-updates-errata/). This is an independent audit.
 
-[Browse all 23 case folders](../ANES/) · [Planned checks](ROADMAP.md)
+[Browse the ANES cases](../ANES/) · [Planned checks](ROADMAP.md)
 
 Each folder contains a README and a runnable R check. Run `make catalog` with base R to check the committed evidence without downloading survey data. For example, `Rscript ANES/022-house-incumbency/check.R` shows districts where ANES and FEC records disagree.
 

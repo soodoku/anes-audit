@@ -52,8 +52,37 @@ changes:
 
 .PHONY: catalog
 catalog:
-	@set -e; for dir in ANES/[0-9]*/; do \
+	@set -e; for dir in ANES/[0-9]*/ GSS/[0-9]*/; do \
 		test -s "$$dir/README.md"; \
-		grep -Fq "($${dir#ANES/})" ANES/README.md; \
+		grep -Fq "($${dir#*/})" "$${dir%%/*}/README.md"; \
 		echo "$$dir"; Rscript --vanilla "$$dir/check.R"; \
 	done
+
+.PHONY: fetch-gss gss anes-studies
+fetch-gss:
+	@mkdir -p data/gss
+	@set -e; while read -r url; do \
+		name=$${url##*/}; year=$${name%_stata.zip}; \
+		if [ "$$year" = GSS ]; then year=cumulative; fi; \
+		curl -fsSL "$$url" -o "data/gss/$$year.zip.part"; \
+		unzip -tq "data/gss/$$year.zip.part"; \
+		mv "data/gss/$$year.zip.part" "data/gss/$$year.zip"; \
+	done < GSS/studies/urls.txt
+	shasum -a 256 -c GSS/studies/SHA256SUMS
+
+gss:
+	shasum -a 256 -c GSS/studies/SHA256SUMS
+	unzip -joq data/gss/cumulative.zip '*.dta' -d data/gss
+	Rscript --vanilla GSS/studies/scan.R
+	Rscript --vanilla GSS/studies/report.R
+	Rscript --vanilla GSS/studies/followup.R
+	Rscript --vanilla GSS/studies/compare.R
+	Rscript --vanilla GSS/studies/test.R
+
+anes-studies:
+	head -2 analysis/STUDY_SHA256SUMS | shasum -a 256 -c -
+	tar -xzf data/anesr.tar.gz --strip-components 2 -C data/studies --include '*/data/timeseries_????.rda'
+	Rscript --vanilla ANES/studies/scan.R
+	Rscript --vanilla ANES/studies/report.R
+	Rscript --vanilla ANES/024-trust-codes/check.R
+	Rscript --vanilla ANES/025-interview-reactions/check.R

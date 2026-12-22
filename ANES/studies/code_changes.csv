@@ -1,0 +1,302 @@
+question,meaning,previous,previous_field,was,year,field,code
+92POST:IW FORM,long questionnaire: panel,1992,V925002,1,1994,V925002,2
+92POST:IW FORM,short questionnaire: panel,1992,V925002,3,1994,V925002,4
+C1a. Is there anything R likes about Democratic Party,don't know,2004,V043052,8,2008,V083045,-8
+C1a. Is there anything R likes about Democratic Party,refused,2004,V043052,9,2008,V083045,-9
+C1c. Is there anything R dislikes about Democratic Party,don't know,2004,V043054,8,2008,V083047,-8
+C1c. Is there anything R dislikes about Democratic Party,refused,2004,V043054,9,2008,V083047,-9
+C2a. Is there anything R likes about Republican Party,don't know,2004,V043056,8,2008,V083049,-8
+C2a. Is there anything R likes about Republican Party,refused,2004,V043056,9,2008,V083049,-9
+C2c. Is there anything R dislikes about Republican Party,don't know,2004,V043058,8,2008,V083051,-8
+C2c. Is there anything R dislikes about Republican Party,refused,2004,V043058,9,2008,V083051,-9
+D2b. Feeling thermometer: CHRISTIAN FUNDAMENTALISTS,refused,2004,V045057,889,2008,V085064b,-9
+D2c. Feeling thermometer: CATHOLICS,refused,2004,V045058,889,2008,V085064c,-9
+D2d. Feeling thermometer: FEMINISTS,refused,2004,V045059,889,2008,V085064d,-9
+D2e. Feeling thermometer: FEDERAL GOVERNMENT IN WASHINGTON,refused,2004,V045060,889,2008,V085064e,-9
+D2f. Feeling thermometer: JEWS,refused,2004,V045061,889,2008,V085064f,-9
+D2g. Feeling thermometer: LIBERALS,refused,2004,V045062,889,2008,V085064g,-9
+D2j. Feeling thermometer: LABOR UNIONS,refused,2004,V045064,889,2008,V085064j,-9
+D2k. Feeling thermometer: POOR PEOPLE,refused,2004,V045065,889,2008,V085064k,-9
+D2m. Feeling thermometer: THE MILITARY,refused,2004,V045066,889,2008,V085064m,-9
+D2n. Feeling thermometer: BIG BUSINESS,refused,2004,V045067,889,2008,V085064n,-9
+D2p. Feeling thermometer: PEOPLE ON WELFARE,refused,2004,V045068,889,2008,V085064p,-9
+D2q. Feeling thermometer: CONSERVATIVES,refused,2004,V045069,889,2008,V085064q,-9
+D2r. Feeling thermometer: WORKING CLASS PEOPLE,refused,2004,V045070,889,2008,V085064r,-9
+DGRE TRUST GOVT DO RIGHT,most of the time,1968,V680504,2,1970,V700151,3
+DGRE TRUST GOVT DO RIGHT,some of the time,1968,V680504,3,1970,V700151,5
+DGRE TRUST GOVT DO RIGHT,none of the time,1968,V680504,5,1970,V700151,7
+DID R VT N PRESL PRIMARY,no,1972,V720166,7,1976,V763035,5
+E1a. Liberal/conservative self-placement -7-point scale,don't know,2004,V043085,88,2008,V083069,-8
+E1a. Liberal/conservative self-placement -7-point scale,refused,2004,V043085,89,2008,V083069,-9
+ESTD FAM INCOME THIS YR,a,1968,V680261,10,1970,V700388,1
+ESTD FAM INCOME THIS YR,j,1968,V680261,23,1970,V700388,10
+ESTD FAM INCOME THIS YR,b,1968,V680261,11,1970,V700388,2
+ESTD FAM INCOME THIS YR,c,1968,V680261,12,1970,V700388,3
+ESTD FAM INCOME THIS YR,d,1968,V680261,13,1970,V700388,4
+ESTD FAM INCOME THIS YR,e,1968,V680261,14,1970,V700388,5
+ESTD FAM INCOME THIS YR,f,1968,V680261,15,1970,V700388,6
+ESTD FAM INCOME THIS YR,g,1968,V680261,20,1970,V700388,7
+ESTD FAM INCOME THIS YR,h,1968,V680261,21,1970,V700388,8
+ESTD FAM INCOME THIS YR,i,1968,V680261,22,1970,V700388,9
+F1. National economy better/worse in last year,don't know,2004,V043097,8,2008,V083083,-8
+F1. National economy better/worse in last year,refused,2004,V043097,9,2008,V083083,-9
+F3. Unemployment better or worse in last year,don't know,2004,V043101,8,2008,V083087,-8
+F3a. How much unemployment better or worse in last year,don't know,2004,V043102,8,2008,V083087a,-8
+F5. Inflation better or worse in last year,don't know,2004,V043104,8,2008,V083089,-8
+F5. Inflation better or worse in last year,refused,2004,V043104,9,2008,V083089,-9
+FTF ONLY: Post IWR Obs- Places where sincerity doubted,no,2012,iwrobspost_doubtsnc,5,2016,V168117,2
+FTF ONLY: Post IWR Obs- R reaction to IW 1,negative - general,2012,iwrobspost_react1,2,2016,V168119,1
+FTF ONLY: Post IWR Obs- R reaction to IW 1,r could not read respondent booklet,2012,iwrobspost_react1,12,2016,V168119,11
+FTF ONLY: Post IWR Obs- R reaction to IW 1,r appeared to enjoy interview,2012,iwrobspost_react1,13,2016,V168119,12
+FTF ONLY: Post IWR Obs- R reaction to IW 1,negative - too long,2012,iwrobspost_react1,3,2016,V168119,2
+FTF ONLY: Post IWR Obs- R reaction to IW 1,negative - too complicated,2012,iwrobspost_react1,4,2016,V168119,3
+FTF ONLY: Post IWR Obs- R reaction to IW 1,negative - boring/tedious/repetitious,2012,iwrobspost_react1,5,2016,V168119,4
+FTF ONLY: Post IWR Obs- R reaction to IW 1,r wanted to stop before interview complete,2012,iwrobspost_react1,6,2016,V168119,5
+FTF ONLY: Post IWR Obs- R reaction to IW 1,r was ill/deaf/tired/had bad eyesight,2012,iwrobspost_react1,7,2016,V168119,6
+FTF ONLY: Post IWR Obs- R reaction to IW 1,r expressed lack of knowledge for interview,2012,iwrobspost_react1,8,2016,V168119,7
+FTF ONLY: Post IWR Obs- R reaction to IW 1,r stressed/agitated by interview process,2012,iwrobspost_react1,9,2016,V168119,8
+FTF ONLY: Post IWR Obs- R reaction to IW 1,r became angry at interview content,2012,iwrobspost_react1,10,2016,V168119,9
+FTF ONLY: Post IWR Obs- R reaction to IW 2,negative - general,2012,iwrobspost_react2,2,2016,V168120,1
+FTF ONLY: Post IWR Obs- R reaction to IW 2,r could not read respondent booklet,2012,iwrobspost_react2,12,2016,V168120,11
+FTF ONLY: Post IWR Obs- R reaction to IW 2,r appeared to enjoy interview,2012,iwrobspost_react2,13,2016,V168120,12
+FTF ONLY: Post IWR Obs- R reaction to IW 2,negative - too long,2012,iwrobspost_react2,3,2016,V168120,2
+FTF ONLY: Post IWR Obs- R reaction to IW 2,negative - too complicated,2012,iwrobspost_react2,4,2016,V168120,3
+FTF ONLY: Post IWR Obs- R reaction to IW 2,negative - boring/tedious/repetitious,2012,iwrobspost_react2,5,2016,V168120,4
+FTF ONLY: Post IWR Obs- R reaction to IW 2,r wanted to stop before interview complete,2012,iwrobspost_react2,6,2016,V168120,5
+FTF ONLY: Post IWR Obs- R reaction to IW 2,r was ill/deaf/tired/had bad eyesight,2012,iwrobspost_react2,7,2016,V168120,6
+FTF ONLY: Post IWR Obs- R reaction to IW 2,r expressed lack of knowledge for interview,2012,iwrobspost_react2,8,2016,V168120,7
+FTF ONLY: Post IWR Obs- R reaction to IW 2,r stressed/agitated by interview process,2012,iwrobspost_react2,9,2016,V168120,8
+FTF ONLY: Post IWR Obs- R reaction to IW 2,r became angry at interview content,2012,iwrobspost_react2,10,2016,V168120,9
+FTF ONLY: Post IWR Obs- R reaction to IW 3,r could not read respondent booklet,2012,iwrobspost_react3,12,2016,V168121,11
+FTF ONLY: Post IWR Obs- R reaction to IW 3,r appeared to enjoy interview,2012,iwrobspost_react3,13,2016,V168121,12
+FTF ONLY: Post IWR Obs- R reaction to IW 3,negative - too long,2012,iwrobspost_react3,3,2016,V168121,2
+FTF ONLY: Post IWR Obs- R reaction to IW 3,negative - too complicated,2012,iwrobspost_react3,4,2016,V168121,3
+FTF ONLY: Post IWR Obs- R reaction to IW 3,negative - boring/tedious/repetitious,2012,iwrobspost_react3,5,2016,V168121,4
+FTF ONLY: Post IWR Obs- R reaction to IW 3,r was ill/deaf/tired/had bad eyesight,2012,iwrobspost_react3,7,2016,V168121,6
+FTF ONLY: Post IWR Obs- R reaction to IW 3,r expressed lack of knowledge for interview,2012,iwrobspost_react3,8,2016,V168121,7
+FTF ONLY: Post IWR Obs- R reaction to IW 3,r stressed/agitated by interview process,2012,iwrobspost_react3,9,2016,V168121,8
+FTF ONLY: Post IWR Obs- R reaction to IW 3,r became angry at interview content,2012,iwrobspost_react3,10,2016,V168121,9
+FTF ONLY: Post IWR Obs- R reaction to IW 4,r appeared to enjoy interview,2012,iwrobspost_react4,13,2016,V168122,12
+FTF ONLY: Post IWR Obs- R reaction to IW 4,r wanted to stop before interview complete,2012,iwrobspost_react4,6,2016,V168122,5
+FTF ONLY: Post IWR Obs- R reaction to IW 4,r expressed lack of knowledge for interview,2012,iwrobspost_react4,8,2016,V168122,7
+FTF ONLY: Post IWR Obs- R reaction to IW 4,r became angry at interview content,2012,iwrobspost_react4,10,2016,V168122,9
+FTF ONLY: Post IWR Obs- R reaction to IW 5,r expressed lack of knowledge for interview,2012,iwrobspost_react5,8,2016,V168123,7
+FTF ONLY: Post IWR Obs- R reaction to IW 6,r could not read respondent booklet,2012,iwrobspost_react6,12,2016,V168124,11
+FTF ONLY: Pre IWR Obs- Estimate family income,"$250,000 or more",2012,iwrobspre_estinc,28,2016,V168023,7
+FTF ONLY: Pre IWR Obs- Places where sincerity doubted,no,2012,iwrobspre_doubtsnc,5,2016,V168021,2
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,negative - general,2012,iwrobspre_react1,2,2016,V168026,1
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,r could not read respondent booklet,2012,iwrobspre_react1,12,2016,V168026,11
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,r appeared to enjoy interview,2012,iwrobspre_react1,13,2016,V168026,12
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,negative - too long,2012,iwrobspre_react1,3,2016,V168026,2
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,negative - too complicated,2012,iwrobspre_react1,4,2016,V168026,3
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,negative - boring/tedious/repetitious,2012,iwrobspre_react1,5,2016,V168026,4
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,r wanted to stop before interview complete,2012,iwrobspre_react1,6,2016,V168026,5
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,r was ill/deaf/tired/had bad eyesight,2012,iwrobspre_react1,7,2016,V168026,6
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,r expressed lack of knowledge for interview,2012,iwrobspre_react1,8,2016,V168026,7
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,r stressed/agitated by interview process,2012,iwrobspre_react1,9,2016,V168026,8
+FTF ONLY: Pre IWR Obs- R reaction to IW 1,r became angry at interview content,2012,iwrobspre_react1,10,2016,V168026,9
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,negative - general,2012,iwrobspre_react2,2,2016,V168027,1
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,r could not read respondent booklet,2012,iwrobspre_react2,12,2016,V168027,11
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,r appeared to enjoy interview,2012,iwrobspre_react2,13,2016,V168027,12
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,negative - too long,2012,iwrobspre_react2,3,2016,V168027,2
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,negative - too complicated,2012,iwrobspre_react2,4,2016,V168027,3
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,negative - boring/tedious/repetitious,2012,iwrobspre_react2,5,2016,V168027,4
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,r wanted to stop before interview complete,2012,iwrobspre_react2,6,2016,V168027,5
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,r was ill/deaf/tired/had bad eyesight,2012,iwrobspre_react2,7,2016,V168027,6
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,r expressed lack of knowledge for interview,2012,iwrobspre_react2,8,2016,V168027,7
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,r stressed/agitated by interview process,2012,iwrobspre_react2,9,2016,V168027,8
+FTF ONLY: Pre IWR Obs- R reaction to IW 2,r became angry at interview content,2012,iwrobspre_react2,10,2016,V168027,9
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,r could not read respondent booklet,2012,iwrobspre_react3,12,2016,V168028,11
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,r appeared to enjoy interview,2012,iwrobspre_react3,13,2016,V168028,12
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,negative - boring/tedious/repetitious,2012,iwrobspre_react3,5,2016,V168028,4
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,r wanted to stop before interview complete,2012,iwrobspre_react3,6,2016,V168028,5
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,r was ill/deaf/tired/had bad eyesight,2012,iwrobspre_react3,7,2016,V168028,6
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,r expressed lack of knowledge for interview,2012,iwrobspre_react3,8,2016,V168028,7
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,r stressed/agitated by interview process,2012,iwrobspre_react3,9,2016,V168028,8
+FTF ONLY: Pre IWR Obs- R reaction to IW 3,r became angry at interview content,2012,iwrobspre_react3,10,2016,V168028,9
+FTF ONLY: Pre IWR Obs- R reaction to IW 4,r could not read respondent booklet,2012,iwrobspre_react4,12,2016,V168029,11
+FTF ONLY: Pre IWR Obs- R reaction to IW 4,r appeared to enjoy interview,2012,iwrobspre_react4,13,2016,V168029,12
+FTF ONLY: Pre IWR Obs- R reaction to IW 4,r wanted to stop before interview complete,2012,iwrobspre_react4,6,2016,V168029,5
+FTF ONLY: Pre IWR Obs- R reaction to IW 4,r expressed lack of knowledge for interview,2012,iwrobspre_react4,8,2016,V168029,7
+FTF ONLY: Pre IWR Obs- R reaction to IW 4,r stressed/agitated by interview process,2012,iwrobspre_react4,9,2016,V168029,8
+FTF ONLY: Pre IWR Obs- R reaction to IW 4,r became angry at interview content,2012,iwrobspre_react4,10,2016,V168029,9
+FTF ONLY: Pre IWR Obs- R reaction to IW 5,r was ill/deaf/tired/had bad eyesight,2012,iwrobspre_react5,7,2016,V168030,6
+FTF ONLY: Pre IWR Obs- R reaction to IW 5,r expressed lack of knowledge for interview,2012,iwrobspre_react5,8,2016,V168030,7
+FTF ONLY: Pre IWR Obs- R reaction to IW 6,r stressed/agitated by interview process,2012,iwrobspre_react6,9,2016,V168031,8
+G1. Which party better: handling nations economy,don't know,2004,V043109,8,2008,V083093,-8
+G1. Which party better: handling nations economy,refused,2004,V043109,9,2008,V083093,-9
+H2. Country would be better off if we just stayed home,don't know,2004,V043113,8,2008,V083096,-8
+H2. Country would be better off if we just stayed home,refused,2004,V043113,9,2008,V083096,-9
+INTERVIEWER EDUCATION,some college,1992,V900050,2,1998,V980059,4
+LENGTH OF PRE-EDITING,not ascertained,1986,V860056,99,1988,V880066,999
+P1b. Federal Budget Spending: Social Security,don't know,2004,V043165,8,2008,V083141,-8
+P1b. Federal Budget Spending: Social Security,refused,2004,V043165,9,2008,V083141,-9
+P1c. Federal Budget Spending: public schools,don't know,2004,V043166,8,2008,V083142,-8
+P1c. Federal Budget Spending: public schools,refused,2004,V043166,9,2008,V083142,-9
+P1d. Federal Budget Spending: science and technology,don't know,2004,V043167,8,2008,V083143,-8
+P1d. Federal Budget Spending: science and technology,refused,2004,V043167,9,2008,V083143,-9
+P1e. Federal Budget Spending: dealing with crime,don't know,2004,V043168,8,2008,V083144,-8
+P1e. Federal Budget Spending: dealing with crime,refused,2004,V043168,9,2008,V083144,-9
+P1f. Federal Budget Spending: welfare programs,don't know,2004,V043169,8,2008,V083145,-8
+P1f. Federal Budget Spending: welfare programs,refused,2004,V043169,9,2008,V083145,-9
+P1g. Federal Budget Spending: child care,don't know,2004,V043170,8,2008,V083146,-8
+P1g. Federal Budget Spending: child care,refused,2004,V043170,9,2008,V083146,-9
+P1h. Federal Budget Spending: foreign aid,don't know,2004,V043171,8,2008,V083147,-8
+P1h. Federal Budget Spending: foreign aid,refused,2004,V043171,9,2008,V083147,-9
+P1j. Federal Budget Spending: aid to the poor,don't know,2004,V043172,8,2008,V083148,-8
+P1j. Federal Budget Spending: aid to the poor,refused,2004,V043172,9,2008,V083148,-9
+P1m. Federal Budget Spending: war on terrorism,don't know,2004,V043174,8,2008,V083150,-8
+P1m. Federal Budget Spending: war on terrorism,refused,2004,V043174,9,2008,V083150,-9
+PARTY R GAVE MONEY TO,republican,1972,V720473,2,1974,V742200,1
+PARTY R GAVE MONEY TO,republican,1974,V742200,1,1976,V763536,2
+PARTY R GAVE MONEY TO,republican,1976,V763536,2,1980,V800814,1
+PERSUASION LETTER SENT,no,1980,V800026,0,1982,V820038,5
+POST: CSES: Close to any political party,no,2012,cses_closepty,2,2016,V162291,5
+POST: CSES: Satisfied with way democracy works in the U.S,not very satisfied,2012,cses_satisdem,3,2016,V162290,4
+POST: Do women complaining about discrim cause more problems,always,2012,modsex_prob,5,2016,V162233,1
+POST: Do women complaining about discrim cause more problems,most of the time,2012,modsex_prob,4,2016,V162233,2
+POST: Do women complaining about discrim cause more problems,some of the time,2012,modsex_prob,2,2016,V162233,4
+POST: Do women complaining about discrim cause more problems,never,2012,modsex_prob,1,2016,V162233,5
+POST: Do women demanding equality seek special favors,always,2012,modsex_special,5,2016,V162232,1
+POST: Do women demanding equality seek special favors,most of the time,2012,modsex_special,4,2016,V162232,2
+POST: Do women demanding equality seek special favors,some of the time,2012,modsex_special,2,2016,V162232,4
+POST: Do women demanding equality seek special favors,never,2012,modsex_special,1,2016,V162232,5
+PRE: 7pt scale guaranteed job-income scale: self-placement,haven't thought much about this,2012,guarpr_self,-2,2020,V201255,99
+PRE: Highest level of Education,some college but no degree,2016,V161270,10,2020,V201510,3
+PRE: Spouse partner: Highest Level of Education,some college but no degree,2016,V161272,10,2020,V201513,3
+PRIMARY AREA CODE,"new york, ny",1984,V840005,301,1988,V880005,1
+PRIMARY AREA CODE,"boston, ma",1984,V840005,310,1988,V880005,10
+PRIMARY AREA CODE,"st. louis, mo",1984,V840005,312,1988,V880005,12
+PRIMARY AREA CODE,"pittsburgh, pa",1984,V840005,313,1988,V880005,13
+PRIMARY AREA CODE,"baltimore, md",1984,V840005,314,1988,V880005,14
+PRIMARY AREA CODE,"buffalo, ny",1984,V840005,317,1988,V880005,17
+PRIMARY AREA CODE,"los angeles, ca",1984,V840005,302,1988,V880005,2
+PRIMARY AREA CODE,"new haven, ct",1984,V840005,321,1988,V880005,21
+PRIMARY AREA CODE,"atlantic city,nj",1984,V840005,323,1988,V880005,23
+PRIMARY AREA CODE,"manchester, nh",1984,V840005,324,1988,V880005,24
+PRIMARY AREA CODE,"milwaukee, wi",1984,V840005,326,1988,V880005,26
+PRIMARY AREA CODE,"dayton, oh",1984,V840005,327,1988,V880005,27
+PRIMARY AREA CODE,"des moines, ia",1984,V840005,329,1988,V880005,29
+PRIMARY AREA CODE,"chicago, il",1984,V840005,303,1988,V880005,3
+PRIMARY AREA CODE,"ft. wayne, in",1984,V840005,332,1988,V880005,32
+PRIMARY AREA CODE,"steubenville, oh",1984,V840005,333,1988,V880005,33
+PRIMARY AREA CODE,"birmingham, al",1984,V840005,336,1988,V880005,36
+PRIMARY AREA CODE,"columbus, ga",1984,V840005,339,1988,V880005,39
+PRIMARY AREA CODE,"mcallen, tx",1984,V840005,344,1988,V880005,44
+PRIMARY AREA CODE,"knoxville, tn",1984,V840005,349,1988,V880005,49
+PRIMARY AREA CODE,"detroit, mi",1984,V840005,305,1988,V880005,5
+PRIMARY AREA CODE,"richmond, va",1984,V840005,350,1988,V880005,50
+PRIMARY AREA CODE,"seattle, wa",1984,V840005,353,1988,V880005,53
+PRIMARY AREA CODE,"denver, co",1984,V840005,355,1988,V880005,55
+PRIMARY AREA CODE,"anaheim, ca",1984,V840005,356,1988,V880005,56
+PRIMARY AREA CODE,"fresno, ca",1984,V840005,358,1988,V880005,58
+PRIMARY AREA CODE,"eugene, or",1984,V840005,359,1988,V880005,59
+PRIMARY AREA CODE,"san francisco,ca",1984,V840005,306,1988,V880005,6
+PRIMARY AREA CODE,"schuyler, ny",1984,V840005,363,1988,V880005,63
+PRIMARY AREA CODE,"houston, tx",1984,V840005,309,1988,V880005,9
+PRIMARY AREA CODE,"new york, ny",1988,V880005,1,1990,V900005,301
+PRIMARY AREA CODE,"los angeles, ca",1988,V880005,2,1990,V900005,302
+PRIMARY AREA CODE,"chicago, il",1988,V880005,3,1990,V900005,303
+PRIMARY AREA CODE,"detroit, mi",1988,V880005,5,1990,V900005,305
+PRIMARY AREA CODE,"houston, tx",1988,V880005,9,1990,V900005,309
+PRIMARY AREA CODE,"boston, ma",1988,V880005,10,1990,V900005,310
+PRIMARY AREA CODE,"st. louis, mo",1988,V880005,12,1990,V900005,312
+PRIMARY AREA CODE,"pittsburgh, pa",1988,V880005,13,1990,V900005,313
+PRIMARY AREA CODE,"baltimore, md",1988,V880005,14,1990,V900005,314
+PRIMARY AREA CODE,"buffalo, ny",1988,V880005,17,1990,V900005,317
+PRIMARY AREA CODE,"new haven, ct",1988,V880005,21,1990,V900005,321
+PRIMARY AREA CODE,"manchester, nh",1988,V880005,24,1990,V900005,324
+PRIMARY AREA CODE,"milwaukee, wi",1988,V880005,26,1990,V900005,326
+PRIMARY AREA CODE,"dayton, oh",1988,V880005,27,1990,V900005,327
+PRIMARY AREA CODE,"des moines, ia",1988,V880005,29,1990,V900005,329
+PRIMARY AREA CODE,"grand rapids, mi",1988,V880005,31,1990,V900005,331
+PRIMARY AREA CODE,"ft. wayne, in",1988,V880005,32,1990,V900005,332
+PRIMARY AREA CODE,"steubenville, oh",1988,V880005,33,1990,V900005,333
+PRIMARY AREA CODE,"birmingham, al",1988,V880005,36,1990,V900005,336
+PRIMARY AREA CODE,"columbus, ga",1988,V880005,39,1990,V900005,339
+PRIMARY AREA CODE,"miami, fl",1988,V880005,40,1990,V900005,340
+PRIMARY AREA CODE,"lakeland, fl",1988,V880005,43,1990,V900005,343
+PRIMARY AREA CODE,"mcallen, tx",1988,V880005,44,1990,V900005,344
+PRIMARY AREA CODE,"wheeling, wv",1988,V880005,47,1990,V900005,347
+PRIMARY AREA CODE,"knoxville, tn",1988,V880005,49,1990,V900005,349
+PRIMARY AREA CODE,"richmond, va",1988,V880005,50,1990,V900005,350
+PRIMARY AREA CODE,"seattle, wa",1988,V880005,53,1990,V900005,353
+PRIMARY AREA CODE,"denver, co",1988,V880005,55,1990,V900005,355
+PRIMARY AREA CODE,"anaheim, ca",1988,V880005,56,1990,V900005,356
+PRIMARY AREA CODE,"fresno, ca",1988,V880005,58,1990,V900005,358
+PRIMARY AREA CODE,"eugene, or",1988,V880005,59,1990,V900005,359
+PRIMARY AREA CODE,"schuyler, ny",1988,V880005,63,1990,V900005,363
+PRIMARY AREA CODE,"boston, ma",1992,V900005,310,1998,V980095,110
+PRIMARY AREA CODE,"new york, ny",1992,V900005,301,1998,V980095,120
+PRIMARY AREA CODE,"philadelphia, pa",1992,V900005,304,1998,V980095,121
+PRIMARY AREA CODE,"chicago, il",1992,V900005,303,1998,V980095,130
+PRIMARY AREA CODE,"detroit, mi",1992,V900005,305,1998,V980095,131
+PRIMARY AREA CODE,"baltimore, md",1992,V900005,314,1998,V980095,152
+PRIMARY AREA CODE,"houston, tx",1992,V900005,309,1998,V980095,170
+PRIMARY AREA CODE,"denver, co",1992,V900005,355,1998,V980095,181
+PRIMARY AREA CODE,"los angeles, ca",1992,V900005,302,1998,V980095,190
+PRIMARY AREA CODE,"anaheim, ca",1992,V900005,356,1998,V980095,194
+PRIMARY AREA CODE,"san francisco, ca",1992,V900005,306,1998,V980095,196
+PRIMARY AREA CODE,"new haven, ct",1992,V900005,321,1998,V980095,211
+PRIMARY AREA CODE,"buffalo, ny",1992,V900005,317,1998,V980095,220
+PRIMARY AREA CODE,"atlantic city, nj",1992,V900005,323,1998,V980095,226
+PRIMARY AREA CODE,"milwaukee, wi",1992,V900005,326,1998,V980095,230
+PRIMARY AREA CODE,"des moines, ia",1992,V900005,329,1998,V980095,240
+PRIMARY AREA CODE,"knoxville, tn",1992,V900005,349,1998,V980095,260
+PRIMARY AREA CODE,"birmingham, al",1992,V900005,336,1998,V980095,262
+PRIMARY AREA CODE,"mcallen, tx",1992,V900005,344,1998,V980095,274
+PRIMARY AREA CODE,"fresno, ca",1992,V900005,358,1998,V980095,292
+PRIMARY PRESL CAND R VTD,george wallace,1972,V720168,1,1976,V763037,16
+PRIMARY PRESL CAND R VTD,hubert humphrey,1972,V720168,12,1976,V763037,6
+Q1. Does R think will vote this November,don't know,2004,V043202,8,2008,V083169,-8
+Q1. Does R think will vote this November,refused,2004,V043202,9,2008,V083169,-9
+Q1a. Who does R think will/would vote for President,don't know,2004,V043203,8,2008,V083169a,-8
+Q1a. Who does R think will/would vote for President,refused,2004,V043203,9,2008,V083169a,-9
+R READ ABT:HOME & GRDNING,sometimes,1974,V742054,3,1976,V763652,2
+R READ ABT:INTNTL AFFRS,sometimes,1974,V742053,3,1976,V763651,2
+R READ ABT:PPL IN CMNTY,sometimes,1974,V742052,3,1976,V763650,2
+R REGISTERED TO VOTE?,no,1972,V720164,2,1976,V763032,5
+R'S CRNT EMPLT STUS,housewife,1968,V680160,5,1970,V700275,4
+R'S CRNT EMPLT STUS,student,1968,V680160,6,1970,V700275,5
+R'S CRNT EMPLT STUS,other,1968,V680160,7,1970,V700275,6
+R-S PARTY REGISTRATION,republican,1976,V763033,5,1982,V820502,3
+RELIGIOUS PREFERENCE,"agnostics,atheis",1980,V800693,728,1984,V840687,800
+SOCIAL CLS-FAM WN R CHLD,upper class,1974,V742527,3,1976,V763488,6
+SUMMARY:R-S EDUCATION,ba level degrees,1984,V840438,9,1986,V860602,6
+W2. Religion provides some guidance in day-to-day living,don't know,2004,V043220,8,2008,V083182,-8
+W3. How often does R pray,don't know,2004,V043221,8,2008,V083183,-8
+W3. How often does R pray,refused,2004,V043221,9,2008,V083183,-9
+W4. Bible is word of God or men,don't know,2004,V043222,8,2008,V083184,-8
+W4. Bible is word of God or men,refused,2004,V043222,9,2008,V083184,-9
+WHCH PARTY AVOIDS WAR,better by reps,1984,V840249,5,1986,V860524,1
+WHCH PARTY AVOIDS WAR,better by dems,1984,V840249,1,1986,V860524,5
+WHO SHLD HELP R-PSNL PBM,a private agency or organization,1972,V720543,20,1974,V742073,2
+WHO SHLD HELP R-PSNL PBM,dk,1972,V720543,98,1974,V742073,8
+WHO SHLD HELP R-PSNL PBM,na,1972,V720543,99,1974,V742073,9
+X1a. Attend religious services how often,don't know,2004,V043224,8,2008,V083186a,-8
+X3b. (Nonattendance) R major religious group,don't know,2004,V043230b,8,2008,V083188b,-8
+X4. Major relig denomination,don't know,2004,V043231,88,2008,V083189,-8
+X4. Major relig denomination,refused,2004,V043231,89,2008,V083189,-9
+X4a. Specific Baptist denomination,don't know,2004,V043232,8,2008,V083190,-8
+X4a. Specific Baptist denomination,refused,2004,V043232,9,2008,V083190,-9
+X4a. Specific Baptist denomination,independent baptist,2004,V043232,4,2008,V083190,5
+X4b. Specific Lutheran denomination,don't know,2004,V043234,8,2008,V083191,-8
+X4d. Specific Presbyterian denomination,don't know,2004,V043236,8,2008,V083193,-8
+XALWAYS VT FOR SAME PTY,(always) same party - democratic,1968,V680128,0,1970,V700197,1
+XCOMMENTS ON VIETNAM,no comments,1968,V680105,92,1970,V700043,0
+XRSNS (D)(R) AVD LGR WAR 1,inap,1968,V680118a,91,1970,V700047a,0
+XRSNS (D)(R) AVD LGR WAR 2,inap,1968,V680118b,91,1970,V700047b,0
+XUNION OF OTHER HSLD MBR,inap,1968,V680206,991,1970,V700353,0
+XWHEN DID R CHANGE PTY,inap,1968,V680122,91,1970,V700186,0
+XWHEN DID R CHANGE PTY,johnson (1965-1968),1968,V680122,64,1970,V700186,66
+Y16d. Working/TLO now - work for self,don't know,2004,V043280,8,2008,V083236,-8
+Y16e. Working/TLO now - work for govt,don't know,2004,V043281,8,2008,V083237,-8
+Y3. Highest grade of school or year of college R completed,don't know,2004,V043252,88,2008,V083217,-8
+Y4. Spouse: highest grade or year of college,don't know,2004,V043255,88,2008,V083219,-8
+Y4a. Did spouse get high school diploma,don't know,2004,V043256a,8,2008,V083220a,-8
+Y4a. Did spouse get high school diploma,refused,2004,V043256a,9,2008,V083220a,-9
+Y4b. Highest degree spouse has earned,don't know,2004,V043256b,8,2008,V083220b,-8
+Y8a. Initial status retiree - when retired Year,don't know,2004,V043266a,8888,2008,V083225a,-8
+Y8a. Initial status retiree - when retired Year,refused,2004,V043266a,8889,2008,V083225a,-9
+Y8b. Initial status retiree - when retired Month,don't know,2004,V043266b,88,2008,V083225b,-8
+Y8b. Initial status retiree - when retired Month,refused,2004,V043266b,89,2008,V083225b,-9
